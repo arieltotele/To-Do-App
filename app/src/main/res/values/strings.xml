@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">To-Do App</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="my_tasks">My tasks</string>
+    <string name="icon_to_add_task">Icon to add task</string>
+    <string name="description_optional">Description (optional)</string>
+    <string name="title_of_task">Title of the task</string>
+    <string name="save_task">Save task</string>
+    <string name="delete_task">Delete task</string>
+    <string name="there_are_no_pending_tasks">There are no pending tasks!</string>
+    <string name="btn_update">Update</string>
+    <string name="error_empty_title">You should enter a title</string>
+</resources>
