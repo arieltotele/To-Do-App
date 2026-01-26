@@ -20,7 +20,6 @@ class TaskDetailFragment : Fragment(R.layout.fragment_task_detail) {
     private val args: TaskDetailFragmentArgs by navArgs()
     private var _binding: FragmentTaskDetailBinding? = null
     private val binding get() = _binding!!
-
     private val viewModel: TaskViewModel by viewModels()
 
     override fun onCreateView(
@@ -70,7 +69,6 @@ class TaskDetailFragment : Fragment(R.layout.fragment_task_detail) {
                     Snackbar.LENGTH_LONG).show()
             }
         }
-
     }
 
     override fun onDestroyView() {

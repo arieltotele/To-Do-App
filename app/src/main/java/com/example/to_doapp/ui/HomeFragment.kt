@@ -40,7 +40,6 @@ class HomeFragment : Fragment(R.layout.fragment_home) {
             val action = HomeFragmentDirections.toTaskDetailFragment()
             findNavController().navigate(action)
         }
-
     }
 
     private fun setupRecyclerView() {
