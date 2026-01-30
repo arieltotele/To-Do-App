@@ -27,6 +27,11 @@ class TaskDetailPage {
         btnSave.perform(click())
     }
 
+    fun verifyFieldsAreEmpty(){
+        etTitle.check(matches(withText("")))
+        etDescription.check(matches(withText("")))
+    }
+
     fun verifyErrorMessageIsDisplayed(expectedMessage: String) {
         onView(withText(expectedMessage)).check(matches(isDisplayed()))
     }

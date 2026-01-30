@@ -19,6 +19,7 @@ class TaskFlowTest : BaseTest() {
         val taskDescription = "This is a test task"
 
         homePage.clickAddTask()
+        detailPage.verifyFieldsAreEmpty()
         detailPage.typeTitle(taskTitle)
         detailPage.typeDescription(taskDescription)
         detailPage.clickSave()
@@ -30,6 +31,7 @@ class TaskFlowTest : BaseTest() {
     fun saveTaskWithEmptyTitle_showsErrorMessage() {
         homePage.clickAddTask()
 
+        detailPage.verifyFieldsAreEmpty()
         detailPage.clickSave()
 
         detailPage.verifyErrorMessageIsDisplayed("You should enter a title")
@@ -38,6 +40,7 @@ class TaskFlowTest : BaseTest() {
     @Test
     fun editExistingTask_andVerifyInList() {
         homePage.clickAddTask()
+        detailPage.verifyFieldsAreEmpty()
         detailPage.typeTitle("Original Task")
         detailPage.clickSave()
 
